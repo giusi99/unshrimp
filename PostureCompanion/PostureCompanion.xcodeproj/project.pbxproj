@@ -1,0 +1,251 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000000000000000000001 /* PostureCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000001 /* PostureCompanionApp.swift */; };
+		B10000000000000000000002 /* MotionTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000002 /* MotionTypes.swift */; };
+		B10000000000000000000003 /* HeadphoneMotionProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000003 /* HeadphoneMotionProviding.swift */; };
+		B10000000000000000000004 /* CoreMotionHeadphoneProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000004 /* CoreMotionHeadphoneProvider.swift */; };
+		B10000000000000000000007 /* MotionTypesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000009 /* MotionTypesTests.swift */; };
+		B10000000000000000000008 /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1000000000000000000000C /* CoreMotion.framework */; };
+		B10000000000000000000009 /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1000000000000000000000D /* UserNotifications.framework */; };
+		B1000000000000000000000A /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1000000000000000000000E /* XCTest.framework */; };
+		B1000000000000000000000B /* PostureEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1000000000000000000000F /* PostureEngine.swift */; };
+		B1000000000000000000000C /* PostureEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000010 /* PostureEngineTests.swift */; };
+		B1000000000000000000000D /* Calibration.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000011 /* Calibration.swift */; };
+		B1000000000000000000000E /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000012 /* SettingsStore.swift */; };
+		B1000000000000000000000F /* CalibrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000013 /* CalibrationTests.swift */; };
+		B10000000000000000000010 /* SettingsStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000014 /* SettingsStoreTests.swift */; };
+		B10000000000000000000011 /* MotionProcessingPipeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000015 /* MotionProcessingPipeline.swift */; };
+		B10000000000000000000012 /* PostureAppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000016 /* PostureAppModel.swift */; };
+		B10000000000000000000013 /* ReminderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000017 /* ReminderService.swift */; };
+		B10000000000000000000014 /* PostureMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000018 /* PostureMenuView.swift */; };
+		B10000000000000000000015 /* PostureAppModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000019 /* PostureAppModelTests.swift */; };
+		B10000000000000000000016 /* Brand.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1000000000000000000001A /* Brand.swift */; };
+		B10000000000000000000017 /* ShrimpMenuBarIconRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1000000000000000000001B /* ShrimpMenuBarIconRenderer.swift */; };
+		B10000000000000000000018 /* BrandRegressionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1000000000000000000001C /* BrandRegressionTests.swift */; };
+		B10000000000000000000019 /* ShrimpMenuBarIconRendererTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1000000000000000000001D /* ShrimpMenuBarIconRendererTests.swift */; };
+		B1000000000000000000001A /* ShrimpMenuBarIcon.svg in Resources */ = {isa = PBXBuildFile; fileRef = C1000000000000000000001E /* ShrimpMenuBarIcon.svg */; };
+		B1000000000000000000001B /* warning-notification-sound.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = C1000000000000000000001F /* warning-notification-sound.mp3 */; };
+		B1000000000000000000001C /* MenuPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000020 /* MenuPresentation.swift */; };
+		B1000000000000000000001D /* MenuPresentationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000021 /* MenuPresentationTests.swift */; };
+		B1000000000000000000001E /* PostureSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000022 /* PostureSettingsView.swift */; };
+		B1000000000000000000001F /* DiagnosticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000023 /* DiagnosticsView.swift */; };
+		B10000000000000000000020 /* AuxiliaryWindowPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000024 /* AuxiliaryWindowPresenter.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D10000000000000000000001 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E10000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000000000000000000001;
+			remoteInfo = PostureCompanion;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C10000000000000000000001 /* PostureCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureCompanionApp.swift; sourceTree = "<group>"; };
+		C10000000000000000000002 /* MotionTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionTypes.swift; sourceTree = "<group>"; };
+		C10000000000000000000003 /* HeadphoneMotionProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadphoneMotionProviding.swift; sourceTree = "<group>"; };
+		C10000000000000000000004 /* CoreMotionHeadphoneProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreMotionHeadphoneProvider.swift; sourceTree = "<group>"; };
+		C10000000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C10000000000000000000008 /* PostureCompanion.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PostureCompanion.entitlements; sourceTree = "<group>"; };
+		C10000000000000000000009 /* MotionTypesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionTypesTests.swift; sourceTree = "<group>"; };
+		C1000000000000000000000A /* PostureCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PostureCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1000000000000000000000B /* PostureCompanionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PostureCompanionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1000000000000000000000C /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
+		C1000000000000000000000D /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		C1000000000000000000000E /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = Developer/Library/Frameworks/XCTest.framework; sourceTree = DEVELOPER_DIR; };
+		C1000000000000000000000F /* PostureEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureEngine.swift; sourceTree = "<group>"; };
+		C10000000000000000000010 /* PostureEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureEngineTests.swift; sourceTree = "<group>"; };
+		C10000000000000000000011 /* Calibration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calibration.swift; sourceTree = "<group>"; };
+		C10000000000000000000012 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		C10000000000000000000013 /* CalibrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationTests.swift; sourceTree = "<group>"; };
+		C10000000000000000000014 /* SettingsStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStoreTests.swift; sourceTree = "<group>"; };
+		C10000000000000000000015 /* MotionProcessingPipeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionProcessingPipeline.swift; sourceTree = "<group>"; };
+		C10000000000000000000016 /* PostureAppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureAppModel.swift; sourceTree = "<group>"; };
+		C10000000000000000000017 /* ReminderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderService.swift; sourceTree = "<group>"; };
+		C10000000000000000000018 /* PostureMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureMenuView.swift; sourceTree = "<group>"; };
+		C10000000000000000000019 /* PostureAppModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureAppModelTests.swift; sourceTree = "<group>"; };
+		C1000000000000000000001A /* Brand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Brand.swift; sourceTree = "<group>"; };
+		C1000000000000000000001B /* ShrimpMenuBarIconRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShrimpMenuBarIconRenderer.swift; sourceTree = "<group>"; };
+		C1000000000000000000001C /* BrandRegressionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandRegressionTests.swift; sourceTree = "<group>"; };
+		C1000000000000000000001D /* ShrimpMenuBarIconRendererTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShrimpMenuBarIconRendererTests.swift; sourceTree = "<group>"; };
+		C1000000000000000000001E /* ShrimpMenuBarIcon.svg */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = ShrimpMenuBarIcon.svg; sourceTree = "<group>"; };
+		C1000000000000000000001F /* warning-notification-sound.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = warning-notification-sound.mp3; sourceTree = "<group>"; };
+		C10000000000000000000020 /* MenuPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuPresentation.swift; sourceTree = "<group>"; };
+		C10000000000000000000021 /* MenuPresentationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuPresentationTests.swift; sourceTree = "<group>"; };
+		C10000000000000000000022 /* PostureSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureSettingsView.swift; sourceTree = "<group>"; };
+		C10000000000000000000023 /* DiagnosticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticsView.swift; sourceTree = "<group>"; };
+		C10000000000000000000024 /* AuxiliaryWindowPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuxiliaryWindowPresenter.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000008 /* CoreMotion.framework in Frameworks */,
+				B10000000000000000000009 /* UserNotifications.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1000000000000000000000A /* XCTest.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G10000000000000000000004 /* PostureCompanion */,
+				G1000000000000000000000D /* PostureCompanionTests */,
+				G10000000000000000000003 /* Frameworks */,
+				G10000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C1000000000000000000000A /* PostureCompanion.app */,
+				C1000000000000000000000B /* PostureCompanionTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000003 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				C1000000000000000000000C /* CoreMotion.framework */,
+				C1000000000000000000000D /* UserNotifications.framework */,
+				C1000000000000000000000E /* XCTest.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000004 /* PostureCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				G10000000000000000000005 /* App */,
+				G10000000000000000000006 /* Motion */,
+				G10000000000000000000007 /* Detection */,
+				G10000000000000000000008 /* AppState */,
+				G10000000000000000000009 /* Persistence */,
+				G1000000000000000000000A /* Reminders */,
+				G1000000000000000000000B /* UI */,
+				G1000000000000000000000C /* Resources */,
+			);
+			path = PostureCompanion;
+			sourceTree = "<group>";
+		};
+		G10000000000000000000005 /* App */ = {isa = PBXGroup; children = (C10000000000000000000001 /* PostureCompanionApp.swift */, C1000000000000000000001A /* Brand.swift */,); path = App; sourceTree = "<group>"; };
+		G10000000000000000000006 /* Motion */ = {isa = PBXGroup; children = (C10000000000000000000002 /* MotionTypes.swift */, C10000000000000000000003 /* HeadphoneMotionProviding.swift */, C10000000000000000000004 /* CoreMotionHeadphoneProvider.swift */,); path = Motion; sourceTree = "<group>"; };
+		G10000000000000000000007 /* Detection */ = {isa = PBXGroup; children = (C1000000000000000000000F /* PostureEngine.swift */, C10000000000000000000011 /* Calibration.swift */,); path = Detection; sourceTree = "<group>"; };
+		G10000000000000000000008 /* AppState */ = {isa = PBXGroup; children = (C10000000000000000000015 /* MotionProcessingPipeline.swift */, C10000000000000000000016 /* PostureAppModel.swift */,); path = AppState; sourceTree = "<group>"; };
+		G10000000000000000000009 /* Persistence */ = {isa = PBXGroup; children = (C10000000000000000000012 /* SettingsStore.swift */,); path = Persistence; sourceTree = "<group>"; };
+		G1000000000000000000000A /* Reminders */ = {isa = PBXGroup; children = (C10000000000000000000017 /* ReminderService.swift */,); path = Reminders; sourceTree = "<group>"; };
+		G1000000000000000000000B /* UI */ = {isa = PBXGroup; children = (C10000000000000000000018 /* PostureMenuView.swift */, C10000000000000000000022 /* PostureSettingsView.swift */, C10000000000000000000023 /* DiagnosticsView.swift */, C10000000000000000000024 /* AuxiliaryWindowPresenter.swift */, C10000000000000000000020 /* MenuPresentation.swift */, C1000000000000000000001B /* ShrimpMenuBarIconRenderer.swift */,); path = UI; sourceTree = "<group>"; };
+		G1000000000000000000000C /* Resources */ = {isa = PBXGroup; children = (C10000000000000000000007 /* Info.plist */, C10000000000000000000008 /* PostureCompanion.entitlements */, G1000000000000000000000E /* Audio */, G1000000000000000000000F /* Images */,); path = Resources; sourceTree = "<group>"; };
+		G1000000000000000000000D /* PostureCompanionTests */ = {isa = PBXGroup; children = (C10000000000000000000009 /* MotionTypesTests.swift */, C10000000000000000000010 /* PostureEngineTests.swift */, C10000000000000000000013 /* CalibrationTests.swift */, C10000000000000000000014 /* SettingsStoreTests.swift */, C10000000000000000000019 /* PostureAppModelTests.swift */, C1000000000000000000001C /* BrandRegressionTests.swift */, C1000000000000000000001D /* ShrimpMenuBarIconRendererTests.swift */, C10000000000000000000021 /* MenuPresentationTests.swift */,); path = PostureCompanionTests; sourceTree = "<group>"; };
+		G1000000000000000000000E /* Audio */ = {isa = PBXGroup; children = (C1000000000000000000001F /* warning-notification-sound.mp3 */,); path = Audio; sourceTree = "<group>"; };
+		G1000000000000000000000F /* Images */ = {isa = PBXGroup; children = (C1000000000000000000001E /* ShrimpMenuBarIcon.svg */,); path = Images; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000001 /* PostureCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = H10000000000000000000002 /* Build configuration list for PBXNativeTarget "PostureCompanion" */;
+			buildPhases = (S10000000000000000000001 /* Sources */, F10000000000000000000001 /* Frameworks */, R10000000000000000000001 /* Resources */,);
+			buildRules = ();
+			dependencies = ();
+			name = PostureCompanion;
+			productName = PostureCompanion;
+			productReference = C1000000000000000000000A /* PostureCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A10000000000000000000002 /* PostureCompanionTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = H10000000000000000000003 /* Build configuration list for PBXNativeTarget "PostureCompanionTests" */;
+			buildPhases = (S10000000000000000000002 /* Sources */, F10000000000000000000002 /* Frameworks */, R10000000000000000000002 /* Resources */,);
+			buildRules = ();
+			dependencies = (D10000000000000000000002 /* PBXTargetDependency */,);
+			name = PostureCompanionTests;
+			productName = PostureCompanionTests;
+			productReference = C1000000000000000000000B /* PostureCompanionTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					A10000000000000000000001 = {CreatedOnToolsVersion = 16.2; };
+					A10000000000000000000002 = {CreatedOnToolsVersion = 16.2; TestTargetID = A10000000000000000000001; };
+				};
+			};
+			buildConfigurationList = H10000000000000000000001 /* Build configuration list for PBXProject "PostureCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base,);
+			mainGroup = G10000000000000000000001;
+			productRefGroup = G10000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A10000000000000000000001 /* PostureCompanion */, A10000000000000000000002 /* PostureCompanionTests */,);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000000000000000000001 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (B1000000000000000000001A /* ShrimpMenuBarIcon.svg in Resources */, B1000000000000000000001B /* warning-notification-sound.mp3 in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+		R10000000000000000000002 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (B10000000000000000000001, B10000000000000000000002, B10000000000000000000003, B10000000000000000000004, B1000000000000000000000B, B1000000000000000000000D, B1000000000000000000000E, B10000000000000000000011, B10000000000000000000012, B10000000000000000000013, B10000000000000000000014, B10000000000000000000016, B10000000000000000000017, B1000000000000000000001C, B1000000000000000000001E, B1000000000000000000001F, B10000000000000000000020,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S10000000000000000000002 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B10000000000000000000007, B1000000000000000000000C, B1000000000000000000000F, B10000000000000000000010, B10000000000000000000015, B10000000000000000000018, B10000000000000000000019, B1000000000000000000001D,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D10000000000000000000002 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = A10000000000000000000001 /* PostureCompanion */; targetProxy = D10000000000000000000001; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		I10000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_OPTIMIZATION_LEVEL = 0; MACOSX_DEPLOYMENT_TARGET = 14.0; ONLY_ACTIVE_ARCH = YES; SDKROOT = macosx; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		I10000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; GCC_C_LANGUAGE_STANDARD = gnu17; MACOSX_DEPLOYMENT_TARGET = 14.0; SDKROOT = macosx; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+		I10000000000000000000003 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_ENTITLEMENTS = PostureCompanion/Resources/PostureCompanion.entitlements; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_APP_SANDBOX = YES; INFOPLIST_FILE = PostureCompanion/Resources/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MACOSX_DEPLOYMENT_TARGET = 14.0; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = app.unshrimp.PostureCompanion; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; }; name = Debug; };
+		I10000000000000000000004 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_ENTITLEMENTS = PostureCompanion/Resources/PostureCompanion.entitlements; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_APP_SANDBOX = YES; INFOPLIST_FILE = PostureCompanion/Resources/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MACOSX_DEPLOYMENT_TARGET = 14.0; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = app.unshrimp.PostureCompanion; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; }; name = Release; };
+		I10000000000000000000005 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; MACOSX_DEPLOYMENT_TARGET = 14.0; PRODUCT_BUNDLE_IDENTIFIER = app.unshrimp.PostureCompanionTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PostureCompanion.app/Contents/MacOS/PostureCompanion"; }; name = Debug; };
+		I10000000000000000000006 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; MACOSX_DEPLOYMENT_TARGET = 14.0; PRODUCT_BUNDLE_IDENTIFIER = app.unshrimp.PostureCompanionTests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PostureCompanion.app/Contents/MacOS/PostureCompanion"; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		H10000000000000000000001 /* Build configuration list for PBXProject "PostureCompanion" */ = {isa = XCConfigurationList; buildConfigurations = (I10000000000000000000001 /* Debug */, I10000000000000000000002 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		H10000000000000000000002 /* Build configuration list for PBXNativeTarget "PostureCompanion" */ = {isa = XCConfigurationList; buildConfigurations = (I10000000000000000000003 /* Debug */, I10000000000000000000004 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		H10000000000000000000003 /* Build configuration list for PBXNativeTarget "PostureCompanionTests" */ = {isa = XCConfigurationList; buildConfigurations = (I10000000000000000000005 /* Debug */, I10000000000000000000006 /* Release */,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = E10000000000000000000001 /* Project object */;
+}
