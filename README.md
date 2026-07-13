@@ -1,4 +1,4 @@
-# unshrimp
+# 🦐 unshrimp
 
 unshrimp is a lightweight, menu-bar-only macOS app that uses motion data from compatible AirPods or Beats to notice sustained head-orientation drift. It helps catch forward slouching and side leaning while you work, without a camera, account, server, or cloud processing.
 
