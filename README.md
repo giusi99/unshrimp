@@ -21,33 +21,35 @@ The app is written in Swift and SwiftUI and stores calibration and preferences l
 
 ## Build and run
 
-The easiest route is to open [PostureCompanion.xcodeproj](PostureCompanion/PostureCompanion.xcodeproj) in Xcode, select the **PostureCompanion** scheme, and press Run. The app has no Dock icon; look for the shrimp in the menu bar.
+The easiest route is to open [Unshrimp.xcodeproj](Unshrimp/Unshrimp.xcodeproj) in Xcode, select the **Unshrimp** scheme, and press Run. The app has no Dock icon; look for the shrimp in the menu bar.
 
 From the repository root, build with:
 
 ```sh
 xcodebuild \
-  -project PostureCompanion/PostureCompanion.xcodeproj \
-  -scheme PostureCompanion \
+  -project Unshrimp/Unshrimp.xcodeproj \
+  -scheme Unshrimp \
   -configuration Debug \
-  -derivedDataPath PostureCompanion/.build \
+  -destination "platform=macOS,arch=$(uname -m)" \
+  -derivedDataPath Unshrimp/.build \
   build
 ```
 
 Launch the resulting development build:
 
 ```sh
-open PostureCompanion/.build/Build/Products/Debug/PostureCompanion.app
+open Unshrimp/.build/Build/Products/Debug/unshrimp.app
 ```
 
 Run the complete test suite:
 
 ```sh
 xcodebuild \
-  -project PostureCompanion/PostureCompanion.xcodeproj \
-  -scheme PostureCompanion \
+  -project Unshrimp/Unshrimp.xcodeproj \
+  -scheme Unshrimp \
   -configuration Debug \
-  -derivedDataPath PostureCompanion/.build \
+  -destination "platform=macOS,arch=$(uname -m)" \
+  -derivedDataPath Unshrimp/.build \
   test
 ```
 
@@ -55,11 +57,43 @@ Clean generated build output:
 
 ```sh
 xcodebuild \
-  -project PostureCompanion/PostureCompanion.xcodeproj \
-  -scheme PostureCompanion \
-  -derivedDataPath PostureCompanion/.build \
+  -project Unshrimp/Unshrimp.xcodeproj \
+  -scheme Unshrimp \
+  -destination "platform=macOS,arch=$(uname -m)" \
+  -derivedDataPath Unshrimp/.build \
   clean
 ```
+
+## Signed release
+
+The Release configuration produces `unshrimp.app` with bundle identifier `com.unshrimp.app`, App Sandbox, and Hardened Runtime enabled. Signing uses automatic Xcode signing; no team, certificate, or notarization credentials are stored in the repository.
+
+After installing a **Developer ID Application** certificate, archive and export with:
+
+```sh
+export DEVELOPMENT_TEAM=YOUR_TEAM_ID
+export DEVELOPER_IDENTITY='Developer ID Application: Publisher Name (TEAMID)'
+
+./Scripts/archive.sh
+./Scripts/export.sh
+./Scripts/create-dmg.sh
+```
+
+Store notarization credentials once in the login Keychain:
+
+```sh
+xcrun notarytool store-credentials unshrimp-notary
+```
+
+Then notarize and verify the generated disk image:
+
+```sh
+DMG=Unshrimp/.build/release/unshrimp-0.1.0.dmg
+./Scripts/notarize.sh "$DMG"
+./Scripts/verify-release.sh "$DMG"
+```
+
+The verified DMG is the artifact to attach to a GitHub Release. Update `MARKETING_VERSION` and `CURRENT_PROJECT_VERSION` in the app target before each release.
 
 ## First-time setup
 
@@ -88,14 +122,14 @@ Headphone samples are processed with lightweight angle math, while menu-bar UI u
 ## Project layout
 
 ```text
-PostureCompanion/
-├── PostureCompanion.xcodeproj/  Xcode project
-├── PostureCompanion/            Application source and bundled resources
-├── PostureCompanionTests/       Unit and coordination tests
-└── Docs/                        Hardware validation notes
+Unshrimp/
+├── Unshrimp.xcodeproj/  Xcode project
+├── Unshrimp/            Application source and bundled resources
+├── UnshrimpTests/       Unit and coordination tests
+└── Docs/                Hardware validation notes
 ```
 
-See [HardwareValidation.md](PostureCompanion/Docs/HardwareValidation.md) for the repeatable real-device QA checklist and known hardware limitations.
+See [HardwareValidation.md](Unshrimp/Docs/HardwareValidation.md) for the repeatable real-device QA checklist and known hardware limitations.
 
 ## Troubleshooting
 
@@ -110,6 +144,6 @@ See [HardwareValidation.md](PostureCompanion/Docs/HardwareValidation.md) for the
 Quit unshrimp, then remove its saved calibration and reset motion permission:
 
 ```sh
-defaults delete app.unshrimp.PostureCompanion
-tccutil reset Motion app.unshrimp.PostureCompanion
+defaults delete com.unshrimp.app
+tccutil reset Motion com.unshrimp.app
 ```

@@ -2,3 +2,4 @@
 .cursor/
 openspec/
 .build/
+*.xcarchive
